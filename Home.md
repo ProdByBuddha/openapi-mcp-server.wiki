@@ -1,1 +1,1 @@
-Welcome to the n8n-mcp-server wiki!
+Welcome to the @prodbybuddha/openapi-mcp-server wiki!
