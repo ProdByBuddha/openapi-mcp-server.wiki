@@ -1,10 +1,13 @@
-# OpenAPI MCP Tools
+# MCP Tools Index
 
-- Total tools: 134
+Generated from current specs.
+
+- Total tools: 151
 - Hostinger: 94
 - n8n: 40
+- Docker: 17
 
-## Jump To
+## [Jump To](#jump-to)
 
 - [Hostinger API Tools](#hostinger-api-tools-94)
     - [Billing](#billing)
@@ -31,7 +34,11 @@
     - [Source Control](#source-control)
     - [Variables](#variables)
     - [Projects](#projects)
-
+- [Docker MCP Tools](#docker-mcp-tools-17)
+    - [CLI Wrappers](#cli-wrappers)
+    - [Compose](#compose)
+    - [Engine API (Raw)](#engine-api-raw)
+    - [Engine Helpers](#engine-helpers)
 ## Usage
 
 - List: tools/list {}
@@ -40,7 +47,7 @@
                    "arguments":{"key": "value"}
                   }
 
-## Hostinger API Tools (94)
+## Hostinger API Tools (94) [Back To Top](#jump-to)
 
 ### Billing
 
@@ -228,7 +235,7 @@ list
 - VPS_installMonarxV1 — Install Monarx
 - VPS_uninstallMonarxV1 — Uninstall Monarx
 
-## n8n API Tools (40)
+## n8n API Tools (40) [Back To Top](#jump-to)
 
 ### Audit
 
@@ -303,3 +310,43 @@ to a project
 a project
 - changeUserRoleInProject — Change a user's
 role in a project
+
+## Docker MCP Tools (17) [Back To Top](#jump-to)
+
+### CLI Wrappers
+
+- docker.ps — List containers
+- docker.images — List images
+- docker.run — Run a container (gated by
+DOCKER_ALLOW_RUN)
+- docker.stop — Stop a container
+- docker.rm — Remove a container
+- docker.logs — Get container logs
+- docker.exec — Exec a command in a container
+(gated by DOCKER_ALLOW_RUN)
+
+### Compose
+
+- docker.compose.up — docker compose up -d
+(gated by DOCKER_ALLOW_RUN)
+- docker.compose.down — docker compose down
+
+### Engine API (Raw)
+
+- docker.engine.request — Call Docker Engine
+API (unix socket or TCP)
+
+### Engine Helpers
+- docker.engine.version — Get Engine version
+- docker.engine.images.list — List images via
+Engine API
+- docker.engine.containers.list — List
+containers via Engine API
+- docker.engine.containers.inspect — Inspect
+a container via Engine API
+- docker.engine.containers.stats — Container
+stats via Engine API
+- docker.engine.containers.logs — Container
+logs via Engine API (non-streaming)
+- docker.engine.containers.top — Process list
+via Engine API
