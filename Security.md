@@ -1,3 +1,5 @@
+# Security Policy
+
 ## Supported Versions
 
 The latest `master` branch is supported. Please update to the latest version before reporting issues.

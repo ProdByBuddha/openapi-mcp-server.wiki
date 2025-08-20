@@ -1,3 +1,5 @@
+# Contributing
+
 Thanks for your interest in contributing! This project aims to globally integrate MCP server and CLI utilities.
 
 Local development
