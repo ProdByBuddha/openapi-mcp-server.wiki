@@ -2,7 +2,7 @@
 
 Total tools: 95
 
-## api
+## Billing
 - billing_cancelSubscriptionV1 — Cancel subscription
 - billing_createServiceOrderV1 — Create service order
 - billing_deletePaymentMethodV1 — Delete payment method
@@ -10,7 +10,8 @@ Total tools: 95
 - billing_getPaymentMethodListV1 — Get payment method list
 - billing_getSubscriptionListV1 — Get subscription list
 - billing_setDefaultPaymentMethodV1 — Set default payment method
-- deleteCredential — Delete credential by ID
+
+## DNS
 - DNS_deleteDNSRecordsV1 — Delete DNS records
 - DNS_getDNSRecordsV1 — Get DNS records
 - DNS_getDNSSnapshotListV1 — Get DNS snapshot list
@@ -19,6 +20,8 @@ Total tools: 95
 - DNS_restoreDNSSnapshotV1 — Restore DNS snapshot
 - DNS_updateDNSRecordsV1 — Update DNS records
 - DNS_validateDNSRecordsV1 — Validate DNS records
+
+## Domains
 - domains_checkDomainAvailabilityV1 — Check domain availability
 - domains_createDomainForwardingV1 — Create domain forwarding
 - domains_createWHOISProfileV1 — Create WHOIS profile
@@ -36,6 +39,8 @@ Total tools: 95
 - domains_getWHOISProfileV1 — Get WHOIS profile
 - domains_purchaseNewDomainV1 — Purchase new domain
 - domains_updateDomainNameserversV1 — Update domain nameservers
+
+## VPS
 - VPS_activateFirewallV1 — Activate firewall
 - VPS_attachPublicKeyV1 — Attach public key
 - VPS_createFirewallRuleV1 — Create firewall rule
@@ -98,3 +103,6 @@ Total tools: 95
 - VPS_updateFirewallRuleV1 — Update firewall rule
 - VPS_updatePostInstallScriptV1 — Update post-install script
 - VPS_updateProjectV1 — Update project
+
+## api
+- deleteCredential — Delete credential by ID
