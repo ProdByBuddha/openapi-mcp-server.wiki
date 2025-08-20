@@ -35,9 +35,10 @@
 ## Usage
 
 - List: tools/list {}
-- Call: tools/call
-{"name":"<toolName>","arguments":
-{"key":"value"}}
+- Call: tools/call{
+                   "name": "<toolName>",
+                   "arguments":{"key": "value"}
+                  }
 
 ## Hostinger API Tools (94)
 
