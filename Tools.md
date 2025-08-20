@@ -1,4 +1,4 @@
-# MCP Tools Index
+# [MCP Tools Index](#jump-to)
 
 Generated from current specs.
 
@@ -7,7 +7,7 @@ Generated from current specs.
 - n8n: 40
 - Docker: 17
 
-## [Jump To](#jump-to)
+## Jump To
 
 - [Hostinger API Tools](#hostinger-api-tools-94)
     - [Billing](#billing)
