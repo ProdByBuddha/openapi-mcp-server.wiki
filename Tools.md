@@ -47,7 +47,8 @@ Generated from current specs.
                    "arguments":{"key": "value"}
                   }
 
-## Hostinger API Tools (94) [Back To Top](#jump-to)
+## Hostinger API Tools (94)
+[Back To Top](#jump-to)
 
 ### Billing
 
@@ -235,7 +236,8 @@ list
 - VPS_installMonarxV1 — Install Monarx
 - VPS_uninstallMonarxV1 — Uninstall Monarx
 
-## n8n API Tools (40) [Back To Top](#jump-to)
+## n8n API Tools (40)
+[Back To Top](#jump-to)
 
 ### Audit
 
@@ -311,7 +313,8 @@ a project
 - changeUserRoleInProject — Change a user's
 role in a project
 
-## Docker MCP Tools (17) [Back To Top](#jump-to)
+## Docker MCP Tools (17)
+[Back To Top](#jump-to)
 
 ### CLI Wrappers
 
