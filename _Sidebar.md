@@ -10,6 +10,7 @@
 - 🔐 [Security](Security)
 - 🤝 [Contributing](Contributing)
 - 📜 [Code of Conduct](Code-of-Conduct)
+- 🎵 [Vibe](Vibe)
 
 ## ⚡ Quick Commands
 
