@@ -6,35 +6,31 @@
 
 ## Jump To
 
-- Hostinger API Tools
-(#hostinger-api-tools-94)
-    - [Billing] (#billing)
-    - [DNS] (#dns)
-    - [Domains] (#domains)
-    - [VPS] (#vps)
+- [Hostinger API Tools](#hostinger-api-tools-94)
+    - [Billing](#billing)
+    - [DNS](#dns)
+    - [Domains](#domains)
+    - [VPS](#vps)
     - [Firewall](#firewall)
     - [Keys](#keys)
     - [Projects](#projects)
     - [Virtual Machines](#virtual-machines)
-    - [Snapshots & Backups]
-(#snapshots--backups)
-    - [Post-Install Scripts]
-(#post-install-scripts)
-    - [Templates & Datacenters]
-(#templates--datacenters)
+    - [Snapshots & Backups](#snapshots--backups)
+    - [Post-Install Scripts](#post-install-scripts)
+    - [Templates & Datacenters](#templates--datacenters)
     - [Metrics & Actions](#metrics--actions)
     - [PTR / Networking](#ptr--networking)
     - [Monarx](#monarx)
-- n8n API Tools (#n8n-api-tools-40)
-    - [Audit] (#audit)
-    - [Credentials] (#credentials)
-    - [Executions] (#executions)
-    - [Workflows] (#workflows)
-    - [Users] (#users)
-    - [Tags] (#tags)
-    - [Source Control] (#source-control)
-    - [Variables] (#variables)
-    - [Projects] (#projects)
+- [n8n API Tools](#n8n-api-tools-40)
+    - [Audit](#audit)
+    - [Credentials](#credentials)
+    - [Executions](#executions)
+    - [Workflows](#workflows)
+    - [Users](#users)
+    - [Tags](#tags)
+    - [Source Control](#source-control)
+    - [Variables](#variables)
+    - [Projects](#projects)
 
 ## Usage
 
